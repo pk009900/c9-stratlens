@@ -1,0 +1,1333 @@
+{
+  "generated_at": "2026-12-20T08:47:34.099665Z",
+  "scope": "c9-circuit",
+  "audit": {
+    "series_processed": 329,
+    "games_valid": 812,
+    "games_rolled_back": 11,
+    "rounds_total": 16900,
+    "casts_in_grid": 435114,
+    "casts_recovered_pre_round": 46943,
+    "casts_gap_fixed": 16398,
+    "op_rounds": 5182
+  },
+  "invalid_game_rows_skipped": 98,
+  "maps": [
+    "abyss",
+    "ascent",
+    "bind",
+    "breeze",
+    "corrode",
+    "fracture",
+    "haven",
+    "icebox",
+    "lotus",
+    "pearl",
+    "split",
+    "summit",
+    "sunset"
+  ],
+  "patches": [
+    "10.00",
+    "10.01",
+    "10.04",
+    "10.05",
+    "10.06",
+    "10.07",
+    "10.08",
+    "10.09",
+    "10.10",
+    "11.00",
+    "11.04",
+    "11.07",
+    "11.09",
+    "12.02",
+    "12.06",
+    "12.07",
+    "12.08",
+    "12.09",
+    "12.11",
+    "13.01",
+    "13.02",
+    "13.04",
+    "13.05"
+  ],
+  "teams": [
+    {
+      "team_id": "79",
+      "team_name": "Cloud9",
+      "is_c9": true,
+      "games_total": 45,
+      "rounds_total": 962,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 102,
+      "casts_total": 14081
+    },
+    {
+      "team_id": "3429",
+      "team_name": "Cloud9 GC",
+      "is_c9": true,
+      "games_total": 21,
+      "rounds_total": 442,
+      "maps": [
+        "abyss",
+        "ascent",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "summit",
+        "sunset"
+      ],
+      "op_rounds": 80,
+      "casts_total": 5810
+    },
+    {
+      "team_id": "3612",
+      "team_name": "Ghost Gaming",
+      "is_c9": false,
+      "games_total": 75,
+      "rounds_total": 1589,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 163,
+      "casts_total": 22658
+    },
+    {
+      "team_id": "96",
+      "team_name": "G2 Esports",
+      "is_c9": false,
+      "games_total": 72,
+      "rounds_total": 1534,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 286,
+      "casts_total": 26913
+    },
+    {
+      "team_id": "1079",
+      "team_name": "Sentinels",
+      "is_c9": false,
+      "games_total": 73,
+      "rounds_total": 1520,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 102,
+      "casts_total": 24478
+    },
+    {
+      "team_id": "55258",
+      "team_name": "Wadadaa",
+      "is_c9": false,
+      "games_total": 71,
+      "rounds_total": 1378,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 565,
+      "casts_total": 20560
+    },
+    {
+      "team_id": "52324",
+      "team_name": "FlyQuest Red",
+      "is_c9": false,
+      "games_total": 63,
+      "rounds_total": 1319,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 221,
+      "casts_total": 16906
+    },
+    {
+      "team_id": "55261",
+      "team_name": ":3",
+      "is_c9": false,
+      "games_total": 62,
+      "rounds_total": 1282,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "summit",
+        "sunset"
+      ],
+      "op_rounds": 172,
+      "casts_total": 17285
+    },
+    {
+      "team_id": "81",
+      "team_name": "MIBR (1)",
+      "is_c9": false,
+      "games_total": 55,
+      "rounds_total": 1189,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 246,
+      "casts_total": 16596
+    },
+    {
+      "team_id": "55796",
+      "team_name": "SEN Otters",
+      "is_c9": false,
+      "games_total": 54,
+      "rounds_total": 1183,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "fracture",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "summit"
+      ],
+      "op_rounds": 207,
+      "casts_total": 15852
+    },
+    {
+      "team_id": "55259",
+      "team_name": "100 Thieves GC",
+      "is_c9": false,
+      "games_total": 52,
+      "rounds_total": 1078,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "breeze",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 189,
+      "casts_total": 14515
+    },
+    {
+      "team_id": "3427",
+      "team_name": "Shopify Rebellion Gold",
+      "is_c9": false,
+      "games_total": 52,
+      "rounds_total": 1077,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 221,
+      "casts_total": 15784
+    },
+    {
+      "team_id": "55262",
+      "team_name": "Teevee",
+      "is_c9": false,
+      "games_total": 49,
+      "rounds_total": 1044,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 126,
+      "casts_total": 14179
+    },
+    {
+      "team_id": "97",
+      "team_name": "NRG",
+      "is_c9": false,
+      "games_total": 49,
+      "rounds_total": 1026,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "sunset"
+      ],
+      "op_rounds": 134,
+      "casts_total": 15871
+    },
+    {
+      "team_id": "337",
+      "team_name": "100 Thieves",
+      "is_c9": false,
+      "games_total": 45,
+      "rounds_total": 951,
+      "maps": [
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 98,
+      "casts_total": 13311
+    },
+    {
+      "team_id": "48457",
+      "team_name": "KR\u00dc Esports",
+      "is_c9": false,
+      "games_total": 45,
+      "rounds_total": 903,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 90,
+      "casts_total": 13768
+    },
+    {
+      "team_id": "1611",
+      "team_name": "Leviat\u00e1n Esports",
+      "is_c9": false,
+      "games_total": 40,
+      "rounds_total": 842,
+      "maps": [
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 114,
+      "casts_total": 11995
+    },
+    {
+      "team_id": "53435",
+      "team_name": "YFP X",
+      "is_c9": false,
+      "games_total": 40,
+      "rounds_total": 831,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "sunset"
+      ],
+      "op_rounds": 116,
+      "casts_total": 12671
+    },
+    {
+      "team_id": "281",
+      "team_name": "Evil Geniuses",
+      "is_c9": false,
+      "games_total": 38,
+      "rounds_total": 818,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 139,
+      "casts_total": 13038
+    },
+    {
+      "team_id": "3412",
+      "team_name": "LOUD (1)",
+      "is_c9": false,
+      "games_total": 36,
+      "rounds_total": 787,
+      "maps": [
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 128,
+      "casts_total": 11803
+    },
+    {
+      "team_id": "55260",
+      "team_name": "Kiri Magenta",
+      "is_c9": false,
+      "games_total": 33,
+      "rounds_total": 690,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 106,
+      "casts_total": 8813
+    },
+    {
+      "team_id": "53367",
+      "team_name": "2GAME eSports",
+      "is_c9": false,
+      "games_total": 28,
+      "rounds_total": 555,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 61,
+      "casts_total": 8755
+    },
+    {
+      "team_id": "99",
+      "team_name": "FURIA",
+      "is_c9": false,
+      "games_total": 29,
+      "rounds_total": 551,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "fracture",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 51,
+      "casts_total": 8009
+    },
+    {
+      "team_id": "55675",
+      "team_name": "Shopify Rebellion Gold",
+      "is_c9": false,
+      "games_total": 27,
+      "rounds_total": 525,
+      "maps": [
+        "ascent",
+        "breeze",
+        "fracture",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 83,
+      "casts_total": 6071
+    },
+    {
+      "team_id": "57049",
+      "team_name": "SwimTrek Blue",
+      "is_c9": false,
+      "games_total": 23,
+      "rounds_total": 452,
+      "maps": [
+        "ascent",
+        "bind",
+        "breeze",
+        "fracture",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 167,
+      "casts_total": 5831
+    },
+    {
+      "team_id": "94",
+      "team_name": "Fnatic",
+      "is_c9": false,
+      "games_total": 19,
+      "rounds_total": 419,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 88,
+      "casts_total": 6016
+    },
+    {
+      "team_id": "53322",
+      "team_name": "WOLVES ESPORTS",
+      "is_c9": false,
+      "games_total": 16,
+      "rounds_total": 349,
+      "maps": [
+        "ascent",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 33,
+      "casts_total": 5629
+    },
+    {
+      "team_id": "917",
+      "team_name": "Paper Rex",
+      "is_c9": false,
+      "games_total": 15,
+      "rounds_total": 347,
+      "maps": [
+        "ascent",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 48,
+      "casts_total": 5516
+    },
+    {
+      "team_id": "53638",
+      "team_name": "Made In Brazil",
+      "is_c9": false,
+      "games_total": 16,
+      "rounds_total": 333,
+      "maps": [
+        "abyss",
+        "bind",
+        "corrode",
+        "haven",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 41,
+      "casts_total": 4593
+    },
+    {
+      "team_id": "55795",
+      "team_name": "YDZ Black",
+      "is_c9": false,
+      "games_total": 16,
+      "rounds_total": 330,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "icebox",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 28,
+      "casts_total": 5145
+    },
+    {
+      "team_id": "57055",
+      "team_name": "MVSK Treasure",
+      "is_c9": false,
+      "games_total": 16,
+      "rounds_total": 325,
+      "maps": [
+        "bind",
+        "breeze",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 38,
+      "casts_total": 4142
+    },
+    {
+      "team_id": "55798",
+      "team_name": "Tenax GC",
+      "is_c9": false,
+      "games_total": 15,
+      "rounds_total": 320,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "haven",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 18,
+      "casts_total": 4087
+    },
+    {
+      "team_id": "4557",
+      "team_name": "^-^",
+      "is_c9": false,
+      "games_total": 15,
+      "rounds_total": 320,
+      "maps": [
+        "abyss",
+        "ascent",
+        "corrode",
+        "haven",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 37,
+      "casts_total": 4256
+    },
+    {
+      "team_id": "54087",
+      "team_name": "Teddy Tactics",
+      "is_c9": false,
+      "games_total": 14,
+      "rounds_total": 291,
+      "maps": [
+        "ascent",
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 25,
+      "casts_total": 4331
+    },
+    {
+      "team_id": "57048",
+      "team_name": "Puppy Thieves",
+      "is_c9": false,
+      "games_total": 15,
+      "rounds_total": 290,
+      "maps": [
+        "ascent",
+        "bind",
+        "breeze",
+        "fracture",
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "op_rounds": 69,
+      "casts_total": 3914
+    },
+    {
+      "team_id": "55264",
+      "team_name": "Fisher Fumblers",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 285,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus"
+      ],
+      "op_rounds": 27,
+      "casts_total": 3529
+    },
+    {
+      "team_id": "53005",
+      "team_name": "Team Liquid Visa",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 274,
+      "maps": [
+        "bind",
+        "corrode",
+        "haven",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 48,
+      "casts_total": 3855
+    },
+    {
+      "team_id": "55794",
+      "team_name": "Mak N Cheese",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 265,
+      "maps": [
+        "abyss",
+        "ascent",
+        "bind",
+        "haven",
+        "lotus"
+      ],
+      "op_rounds": 49,
+      "casts_total": 3682
+    },
+    {
+      "team_id": "57052",
+      "team_name": "SaD GC",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 265,
+      "maps": [
+        "ascent",
+        "bind",
+        "fracture",
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "op_rounds": 45,
+      "casts_total": 3320
+    },
+    {
+      "team_id": "55263",
+      "team_name": "Berzerkers Dawn",
+      "is_c9": false,
+      "games_total": 12,
+      "rounds_total": 262,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 61,
+      "casts_total": 3901
+    },
+    {
+      "team_id": "55799",
+      "team_name": "Artificial Intelligence",
+      "is_c9": false,
+      "games_total": 12,
+      "rounds_total": 259,
+      "maps": [
+        "ascent",
+        "corrode",
+        "haven",
+        "icebox",
+        "sunset"
+      ],
+      "op_rounds": 23,
+      "casts_total": 2941
+    },
+    {
+      "team_id": "57054",
+      "team_name": "EMPIRE GC",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 257,
+      "maps": [
+        "ascent",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 25,
+      "casts_total": 3104
+    },
+    {
+      "team_id": "57051",
+      "team_name": "Frost White",
+      "is_c9": false,
+      "games_total": 12,
+      "rounds_total": 252,
+      "maps": [
+        "ascent",
+        "bind",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 26,
+      "casts_total": 3361
+    },
+    {
+      "team_id": "57056",
+      "team_name": "Monarch-X GC",
+      "is_c9": false,
+      "games_total": 13,
+      "rounds_total": 238,
+      "maps": [
+        "bind",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 46,
+      "casts_total": 3150
+    },
+    {
+      "team_id": "55797",
+      "team_name": "Alliance Angels",
+      "is_c9": false,
+      "games_total": 11,
+      "rounds_total": 225,
+      "maps": [
+        "ascent",
+        "bind",
+        "corrode",
+        "haven",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 20,
+      "casts_total": 2868
+    },
+    {
+      "team_id": "404",
+      "team_name": "Gen.G",
+      "is_c9": false,
+      "games_total": 10,
+      "rounds_total": 215,
+      "maps": [
+        "haven",
+        "icebox",
+        "lotus",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 55,
+      "casts_total": 2974
+    },
+    {
+      "team_id": "55267",
+      "team_name": "Evolution",
+      "is_c9": false,
+      "games_total": 10,
+      "rounds_total": 202,
+      "maps": [
+        "haven",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 14,
+      "casts_total": 2887
+    },
+    {
+      "team_id": "57053",
+      "team_name": "Auraboros",
+      "is_c9": false,
+      "games_total": 10,
+      "rounds_total": 197,
+      "maps": [
+        "ascent",
+        "bind",
+        "breeze",
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "op_rounds": 19,
+      "casts_total": 2369
+    },
+    {
+      "team_id": "55268",
+      "team_name": "Prosperity X",
+      "is_c9": false,
+      "games_total": 11,
+      "rounds_total": 197,
+      "maps": [
+        "haven",
+        "icebox",
+        "lotus",
+        "pearl",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 9,
+      "casts_total": 2909
+    },
+    {
+      "team_id": "55265",
+      "team_name": "kessoku band",
+      "is_c9": false,
+      "games_total": 9,
+      "rounds_total": 191,
+      "maps": [
+        "ascent",
+        "haven",
+        "lotus",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 22,
+      "casts_total": 2651
+    },
+    {
+      "team_id": "57050",
+      "team_name": "HyperSpeed Golden",
+      "is_c9": false,
+      "games_total": 9,
+      "rounds_total": 190,
+      "maps": [
+        "bind",
+        "fracture",
+        "haven",
+        "lotus",
+        "split"
+      ],
+      "op_rounds": 48,
+      "casts_total": 2565
+    },
+    {
+      "team_id": "3416",
+      "team_name": "VISA KR\u00dc Blaze",
+      "is_c9": false,
+      "games_total": 9,
+      "rounds_total": 189,
+      "maps": [
+        "bind",
+        "corrode",
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 24,
+      "casts_total": 2394
+    },
+    {
+      "team_id": "83",
+      "team_name": "Team Liquid",
+      "is_c9": false,
+      "games_total": 8,
+      "rounds_total": 187,
+      "maps": [
+        "haven",
+        "icebox",
+        "lotus",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 8,
+      "casts_total": 2416
+    },
+    {
+      "team_id": "48626",
+      "team_name": "Bilibili Gaming",
+      "is_c9": false,
+      "games_total": 8,
+      "rounds_total": 179,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 20,
+      "casts_total": 2623
+    },
+    {
+      "team_id": "3530",
+      "team_name": "G2 Gozen",
+      "is_c9": false,
+      "games_total": 8,
+      "rounds_total": 168,
+      "maps": [
+        "bind",
+        "corrode",
+        "haven",
+        "split",
+        "sunset"
+      ],
+      "op_rounds": 15,
+      "casts_total": 2382
+    },
+    {
+      "team_id": "56733",
+      "team_name": "Evictix GC",
+      "is_c9": false,
+      "games_total": 7,
+      "rounds_total": 143,
+      "maps": [
+        "abyss",
+        "breeze",
+        "corrode",
+        "haven",
+        "pearl"
+      ],
+      "op_rounds": 15,
+      "casts_total": 1746
+    },
+    {
+      "team_id": "55266",
+      "team_name": "Catnappers",
+      "is_c9": false,
+      "games_total": 7,
+      "rounds_total": 134,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus"
+      ],
+      "op_rounds": 20,
+      "casts_total": 1735
+    },
+    {
+      "team_id": "55477",
+      "team_name": "Ninetails",
+      "is_c9": false,
+      "games_total": 7,
+      "rounds_total": 132,
+      "maps": [
+        "bind",
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 13,
+      "casts_total": 1750
+    },
+    {
+      "team_id": "56253",
+      "team_name": "Nova Esports GC",
+      "is_c9": false,
+      "games_total": 6,
+      "rounds_total": 129,
+      "maps": [
+        "bind",
+        "corrode",
+        "haven",
+        "split"
+      ],
+      "op_rounds": 18,
+      "casts_total": 1527
+    },
+    {
+      "team_id": "53372",
+      "team_name": "GIANTX (2)",
+      "is_c9": false,
+      "games_total": 6,
+      "rounds_total": 127,
+      "maps": [
+        "abyss",
+        "haven",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 19,
+      "casts_total": 1562
+    },
+    {
+      "team_id": "3604",
+      "team_name": "Rex Regum Qeon",
+      "is_c9": false,
+      "games_total": 5,
+      "rounds_total": 100,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "lotus"
+      ],
+      "op_rounds": 8,
+      "casts_total": 1516
+    },
+    {
+      "team_id": "48235",
+      "team_name": "Karmine Corp GC",
+      "is_c9": false,
+      "games_total": 5,
+      "rounds_total": 94,
+      "maps": [
+        "abyss",
+        "corrode",
+        "haven",
+        "sunset"
+      ],
+      "op_rounds": 17,
+      "casts_total": 1235
+    },
+    {
+      "team_id": "55641",
+      "team_name": "Xipto Esports",
+      "is_c9": false,
+      "games_total": 5,
+      "rounds_total": 93,
+      "maps": [
+        "abyss",
+        "bind",
+        "corrode",
+        "pearl",
+        "split"
+      ],
+      "op_rounds": 15,
+      "casts_total": 1322
+    },
+    {
+      "team_id": "56734",
+      "team_name": "Maui Wowie",
+      "is_c9": false,
+      "games_total": 4,
+      "rounds_total": 82,
+      "maps": [
+        "bind",
+        "breeze",
+        "haven"
+      ],
+      "op_rounds": 14,
+      "casts_total": 840
+    },
+    {
+      "team_id": "173",
+      "team_name": "Team Heretics",
+      "is_c9": false,
+      "games_total": 4,
+      "rounds_total": 81,
+      "maps": [
+        "icebox",
+        "lotus",
+        "pearl"
+      ],
+      "op_rounds": 8,
+      "casts_total": 1103
+    },
+    {
+      "team_id": "54395",
+      "team_name": "Xi Lai Gaming",
+      "is_c9": false,
+      "games_total": 4,
+      "rounds_total": 75,
+      "maps": [
+        "haven",
+        "icebox",
+        "lotus",
+        "sunset"
+      ],
+      "op_rounds": 6,
+      "casts_total": 1090
+    },
+    {
+      "team_id": "57787",
+      "team_name": "HIMMERS",
+      "is_c9": false,
+      "games_total": 3,
+      "rounds_total": 62,
+      "maps": [
+        "abyss",
+        "ascent",
+        "lotus"
+      ],
+      "op_rounds": 11,
+      "casts_total": 823
+    },
+    {
+      "team_id": "57794",
+      "team_name": "The Spiders",
+      "is_c9": false,
+      "games_total": 2,
+      "rounds_total": 47,
+      "maps": [
+        "lotus",
+        "summit"
+      ],
+      "op_rounds": 9,
+      "casts_total": 610
+    },
+    {
+      "team_id": "57791",
+      "team_name": "Los Chudeles",
+      "is_c9": false,
+      "games_total": 2,
+      "rounds_total": 40,
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "op_rounds": 8,
+      "casts_total": 501
+    },
+    {
+      "team_id": "57788",
+      "team_name": "Revitalize GC",
+      "is_c9": false,
+      "games_total": 2,
+      "rounds_total": 39,
+      "maps": [
+        "haven",
+        "lotus"
+      ],
+      "op_rounds": 1,
+      "casts_total": 483
+    },
+    {
+      "team_id": "48623",
+      "team_name": "Overkill",
+      "is_c9": false,
+      "games_total": 2,
+      "rounds_total": 37,
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "op_rounds": 4,
+      "casts_total": 621
+    },
+    {
+      "team_id": "57789",
+      "team_name": "ROSO GC",
+      "is_c9": false,
+      "games_total": 2,
+      "rounds_total": 36,
+      "maps": [
+        "lotus",
+        "pearl"
+      ],
+      "op_rounds": 0,
+      "casts_total": 493
+    }
+  ]
+}
