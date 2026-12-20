@@ -18,6 +18,7 @@ const OP_SLICES = ['all', '0-20s', '20-40s', '40s+'] as const;
 export const App: React.FC = () => {
   const [indexData, setIndexData] = useState<IndexPayload | null>(null);
   const [teamId, setTeamId] = useState<string>('');
+  const [teamSearch, setTeamSearch] = useState('');
   const [teamData, setTeamData] = useState<TeamPayload | null>(null);
   const [selectedMap, setSelectedMap] = useState<string>('');
   const [tab, setTab] = useState<TabMode>('utility');
@@ -81,6 +82,12 @@ export const App: React.FC = () => {
     () => (indexData?.teams || []).filter((t) => t.is_c9),
     [indexData]
   );
+  const teamSearchQuery = teamSearch.trim().toLowerCase();
+  const filteredTeams = (indexData?.teams || []).filter((t) =>
+    t.team_name.toLowerCase().includes(teamSearchQuery)
+  );
+  const selectedTeam = indexData?.teams.find((t) => t.team_id === teamId);
+  const selectedTeamIsFiltered = filteredTeams.some((t) => t.team_id === teamId);
 
   const exportBrief = () => {
     if (!teamData || !mapBundle) return;
@@ -141,7 +148,10 @@ export const App: React.FC = () => {
             <button
               key={c9.team_id}
               className={`btn ${teamId === c9.team_id ? 'btn-active' : 'btn-c9'}`}
-              onClick={() => setTeamId(c9.team_id)}
+              onClick={() => {
+                setTeamSearch('');
+                setTeamId(c9.team_id);
+              }}
             >
               <ShieldAlert size={14} />
               Self-Scout {c9.team_name}
@@ -157,15 +167,35 @@ export const App: React.FC = () => {
       {/* Primary Coach Filter Bar */}
       <section className="controls">
         <div className="field">
-          <label>Target Team ({indexData.teams.length} Pro Teams — VCT Americas, Masters &amp; GC)</label>
-          <select value={teamId} onChange={(e) => setTeamId(e.target.value)}>
-            {indexData.teams.map((t) => (
+          <label htmlFor="team-search">Search teams</label>
+          <input
+            id="team-search"
+            className="team-search"
+            type="search"
+            value={teamSearch}
+            onChange={(e) => setTeamSearch(e.target.value)}
+            placeholder="Type a team name..."
+            autoComplete="off"
+          />
+          <label htmlFor="target-team">Target Team ({indexData.teams.length} Pro Teams — VCT Americas, Masters &amp; GC)</label>
+          <select id="target-team" value={teamId} onChange={(e) => setTeamId(e.target.value)}>
+            {!selectedTeamIsFiltered && selectedTeam && (
+              <option value={selectedTeam.team_id} disabled>
+                Current selection: {selectedTeam.team_name} (not in search results)
+              </option>
+            )}
+            {filteredTeams.map((t) => (
               <option key={t.team_id} value={t.team_id}>
                 {t.is_c9 ? '★ [SELF-SCOUT] ' : ''}
                 {t.team_name} — {t.games_total} maps · {t.rounds_total} rounds · {t.op_rounds} OP rounds
               </option>
             ))}
           </select>
+          {filteredTeams.length === 0 && (
+            <p className="field-hint" role="status">
+              No teams match “{teamSearch.trim()}”. Clear the search to see all teams; your current selection is unchanged.
+            </p>
+          )}
         </div>
 
         <div className="field">

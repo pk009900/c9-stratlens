@@ -68,12 +68,17 @@ body {
   display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em;
   color: var(--muted); margin-bottom: 6px; font-weight: 600;
 }
-.field select {
+.field select,
+.field input[type='search'] {
   width: 100%; background: #09101f; color: var(--text);
   border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px;
   font-size: 13px; font-weight: 500; outline: none;
 }
-.field select:focus { border-color: var(--c9); }
+.field input[type='search'] { margin-bottom: 8px; }
+.field select:focus,
+.field input[type='search']:focus { border-color: var(--c9); }
+.field input[type='search']::placeholder { color: #64748b; }
+.field-hint { margin-top: 6px; color: var(--muted); font-size: 11px; }
 
 .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 .tab {
